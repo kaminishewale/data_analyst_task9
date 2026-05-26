@@ -1,0 +1,40 @@
+regional_market,product_category,total_revenue,total_profit
+Central,Technology,2076899.32128,271076.84128
+Central,Office Supplies,1846870.552,242629.4418
+Central,Furniture,1720835.1666,109101.6802
+South,Technology,1139992.17176,100416.27856
+South,Furniture,1031499.232,45303.2562
+South,Office Supplies,1030322.678,134991.9976
+North,Technology,991604.46304,198544.98304
+Oceania,Furniture,820936.008,64097.808
+Oceania,Technology,816005.964,109468.044
+North,Furniture,755259.836,61844.136
+North,Office Supplies,749466.906,128806.786
+North Asia,Furniture,671432.922,104362.602
+Southeast Asia,Technology,659502.768,41897.688
+Africa,Technology,644734.086,88258.986
+North Asia,Technology,628077.09,144942.03
+Southeast Asia,Furniture,626773.407,-14539.533
+Central Asia,Technology,611394.63,112879.95
+EMEA,Technology,601709.166,34988.886
+Central Asia,Furniture,568725.804,97871.424
+Oceania,Office Supplies,563427.252,66612.372
+EMEA,Office Supplies,553371.984,29738.784
+Africa,Office Supplies,533511.066,56960.106
+East,Technology,529947.962,94924.0702
+West,Furniture,505225.487,23009.9006
+West,Technology,503983.664,88607.2992
+Southeast Asia,Office Supplies,482570.163,8346.503
+EMEA,Furniture,457241.472,23068.272
+West,Office Supplies,441706.498,105219.698
+East,Furniture,416582.408,6092.3316
+East,Office Supplies,411032.11,82029.1582
+North Asia,Office Supplies,397109.55,81852.21
+Africa,Furniture,389301.27,32524.17
+Central Asia,Office Supplies,325532.7,54209.0
+Caribbean,Furniture,236744.8,12446.92
+Caribbean,Technology,232666.09008,27059.17008
+Caribbean,Office Supplies,179150.832,29636.552
+Canada,Office Supplies,60068.16,15915.06
+Canada,Technology,52597.62,14493.24
+Canada,Furniture,21190.56,5226.48
